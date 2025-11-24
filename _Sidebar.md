@@ -12,6 +12,13 @@
 </details>
 
 <details>
+<summary><b>authentication-server</b> (1)</summary>
+<ul>
+<li><a href='authentication-server/1.0.0-20251124-073422-9ac0d03.md'>1.0.0-20251124-073422-...</a></li>
+</ul>
+</details>
+
+<details>
 <summary><b>ci-test</b> (9)</summary>
 <ul>
 <li><a href='ci-test/1.0.0-20251124-072959-f65504b.md'>1.0.0-20251124-072959-...</a></li>
