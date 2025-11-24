@@ -5,6 +5,13 @@
 ### 📦 Release Notes
 
 <details>
+<summary><b>assetstack</b> (1)</summary>
+<ul>
+<li><a href='assetstack/1.0.0-20251124-073000-f65504b.md'>1.0.0-20251124-073000-...</a></li>
+</ul>
+</details>
+
+<details>
 <summary><b>ci-test</b> (8)</summary>
 <ul>
 <li><a href='ci-test/1.0.0-20251124-071930-9f41dd6.md'>1.0.0-20251124-071930-...</a></li>
