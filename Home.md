@@ -18,7 +18,7 @@
 
 ---
 
-Welcome to the **Cats World**! 🐾 Here at **Semir Intellisync**, we maintain the world's largest collection of **50+ cats** — all documented and organized in our release wiki. This site auto-updates with each release, ensuring that all our kittens (services) are well cared for and cataloged. 
+Welcome to the **Cats World**! 🐾 Here at **Semir Intellisync**, we maintain the world's largest collection of **50+ cats** all documented and organized in our release wiki. This site auto-updates with each release, ensuring that all our kittens (services) are well cared for and cataloged. 
 
 ---
 
@@ -46,7 +46,7 @@ Use the **Sidebar** on the right to explore our cat-themed microservices:
 ### Available Services
 
 **1. `auth-service` 🐱**  
-This cat handles all the important stuff — like making sure everyone gets into the catnip party.  
+This cat handles all the important stuff like making sure everyone gets into the catnip party.  
 ![Cat GIF](https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif)
 
 **2. `user-service` 🐱**  
@@ -68,7 +68,7 @@ It keeps all your important data safe and cozy, like a cat curled up in a blanke
 ---
 
 ### Bonus: **Meet the Cats**  
-Here are the rest of the cats from our army — they work behind the scenes, keeping things purrfect.
+Here are the rest of the cats from our army they work behind the scenes, keeping things purrfect.
 
 ![Cat GIF](https://media.giphy.com/media/BK1EfIsdkKZMY/giphy.gif)  
 ![Cat GIF](https://media.giphy.com/media/BBNYBoYa5VwtO/giphy.gif)  
