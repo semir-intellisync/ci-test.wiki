@@ -1,12 +1,13 @@
-## 🧭 Navigation
+## Navigation
 
-📂 [[Home]]
+[[Home]]
 
-### 📦 Release Notes
+### Release Notes
 
 <details>
-<summary><b>assetstack</b> (3)</summary>
+<summary><b>assetstack</b> (4)</summary>
 <ul>
+<li><a href='assetstack/1.0.0-20251124-081735-68fdb52.md'>1.0.0-20251124-081735-...</a></li>
 <li><a href='assetstack/1.0.0-20251124-075533-75b2ff0.md'>1.0.0-20251124-075533-...</a></li>
 <li><a href='assetstack/1.0.0-20251124-074201-9ac0d03.md'>1.0.0-20251124-074201-...</a></li>
 <li><a href='assetstack/1.0.0-20251124-073000-f65504b.md'>1.0.0-20251124-073000-...</a></li>
