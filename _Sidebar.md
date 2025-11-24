@@ -13,8 +13,9 @@
 </details>
 
 <details>
-<summary><b>authentication-server</b> (1)</summary>
+<summary><b>authentication-server</b> (2)</summary>
 <ul>
+<li><a href='authentication-server/2025.11.246-rc.md'>2025.11.246-rc</a></li>
 <li><a href='authentication-server/2025.11.245-rc.md'>2025.11.245-rc</a></li>
 </ul>
 </details>
