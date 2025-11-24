@@ -5,8 +5,9 @@
 ### 📦 Release Notes
 
 <details>
-<summary><b>assetstack</b> (1)</summary>
+<summary><b>assetstack</b> (2)</summary>
 <ul>
+<li><a href='assetstack/1.0.0-20251124-074201-9ac0d03.md'>1.0.0-20251124-074201-...</a></li>
 <li><a href='assetstack/1.0.0-20251124-073000-f65504b.md'>1.0.0-20251124-073000-...</a></li>
 </ul>
 </details>
