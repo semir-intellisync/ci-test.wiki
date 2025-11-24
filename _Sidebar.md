@@ -12,8 +12,9 @@
 </details>
 
 <details>
-<summary><b>ci-test</b> (8)</summary>
+<summary><b>ci-test</b> (9)</summary>
 <ul>
+<li><a href='ci-test/1.0.0-20251124-072959-f65504b.md'>1.0.0-20251124-072959-...</a></li>
 <li><a href='ci-test/1.0.0-20251124-071930-9f41dd6.md'>1.0.0-20251124-071930-...</a></li>
 <li><a href='ci-test/1.0.0-20251124-071622-9434de3.md'>1.0.0-20251124-071622-...</a></li>
 <li><a href='ci-test/1.0.0-20251124-070901-ede4aed.md'>1.0.0-20251124-070901-...</a></li>
