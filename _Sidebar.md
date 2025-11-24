@@ -5,8 +5,9 @@
 ### 📦 Release Notes
 
 <details>
-<summary><b>ci-test</b> (5)</summary>
+<summary><b>ci-test</b> (6)</summary>
 <ul>
+<li><a href='ci-test/1.0.0-20251124-070901-ede4aed.md'>1.0.0-20251124-070901-...</a></li>
 <li><a href='ci-test/1.0.0-20251124-065821-9f41dd6.md'>1.0.0-20251124-065821-...</a></li>
 <li><a href='ci-test/1.0.0-20251124-065303-6ba3688.md'>1.0.0-20251124-065303-...</a></li>
 <li><a href='ci-test/1.0.0-20251124-065028-12448c8.md'>1.0.0-20251124-065028-...</a></li>
